@@ -313,7 +313,7 @@ acesso identificadas no sistema anterior.
 
 ## 1.6 Protótipo Navegável
 
-🔗 **Link do protótipo no Figma:** \[[LINK PARA ACESSAR PROTÓTIPO](https://www.figma.com/design/3mNQlDODsqmPzpgwbFQzp7/School-Staff-Application-Ui--Community-?node-id=109-387&t=WApz6qvlJfn2mM2y-1)\]
+🔗 **Link do protótipo no Figma:** \[[LINK PARA ACESSAR PROTÓTIPO](https://www.figma.com/proto/3mNQlDODsqmPzpgwbFQzp7/School-Staff-Application-Ui--Community-?node-id=5-54&t=WApz6qvlJfn2mM2y-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=3%3A4)\]
 
 O protótipo deve demonstrar o fluxo de utilização do professor, com
 atenção especial ao acesso inicial e às principais tarefas acadêmicas:
