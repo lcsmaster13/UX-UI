@@ -26,7 +26,7 @@
 
 ## 1. Visão Geral do Projeto
 
-O **Portal do Professor da Escola Sonserina de Magia** é um produto digital
+O **Portal do Professor/aluno da Escola Sonserina de Magia** é um produto digital
 (web/app) que centraliza a vida acadêmica do Professor: Aulas, grade de
 disciplinas, notas, biblioteca arcana, calendário de provas e
 comunicação com Alunos.
@@ -60,12 +60,12 @@ abandono nas primeiras interações.
   -----------------------------------------------------------------------
   Persona                 Perfil                  Contexto de uso
   ----------------------- ----------------------- -----------------------
-  **Professor novato       Primeiro contato com a  Mobile, com apoio de
-  (30--64 anos)**         escola, pouca autonomia responsável
+  **Alunos matriculados   Primeiro contato com a  Mobile, com apoio de
+  (12--16 anos)**         escola, pouca autonomia responsável
                           digital                 
 
-  **Professor veterano    Usa o portal para a     Mobile e desktop
-  (15--18 anos)**         rotina acadêmica        
+  **adm escolar           Usa o portal para a     Mobile e desktop
+  (30--45 anos)**         rotina acadêmica        
 
   **Professor/Mestre**    Publica notas,          Desktop
                           materiais e avisos      
