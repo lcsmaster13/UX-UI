@@ -72,15 +72,13 @@ abandono nas primeiras interações.
                           materiais e avisos      
   -----------------------------------------------------------------------
 
-**Persona principal --- "Aline, a Sonserina ambiciosa":**
+**Persona principal --- "Silvana, a Sonserina ambiciosa":**
 
--   16 anos, 5º ano da Sonserina;
+-   36 anos, Professora da Sonserina;
 -   Acessa o portal pelo celular entre as aulas;
--   Quer consultar **notas e prazos** rapidamente, sem cliques
+-   Quer marcar  **notas e prazos** rapidamente, sem cliques
     desnecessários.
 
-> 🖼️ **PRINT 02 --- Persona / Mapa de empatia**\
-> ![Persona Aline](prints/02-persona.png)
 
 ### 😖 Dores e necessidades
 
@@ -173,13 +171,11 @@ localização das informações.
 > ![Turmas](prints/08-turmas.png)
 
 > 🖼️ **PRINT 09 --- Lista de alunos e controle de presença**\
-> ![Presenças](prints/09-presencas.png)
+> ![Presenças](prints/08-turmas.png)
 
 > 🖼️ **PRINT 10 --- Lançamento e consulta de notas**\
 > ![Notas](prints/10-notas.png)
 
-> 🖼️ **PRINT 11 --- Perfil e configurações**\
-> ![Perfil](prints/11-perfil.png)
 
 ------------------------------------------------------------------------
 
@@ -247,31 +243,12 @@ acesso identificadas no sistema anterior.
                                       o uso
   -----------------------------------------------------------------------
 
-> 🖼️ **PRINT 12 --- Arquitetura da informação / Sitemap**\
-> ![Sitemap](prints/12-sitemap.png)
-
-> 🖼️ **PRINT 13 --- Wireframes (baixa fidelidade)**\
-> ![Wireframes](prints/13-wireframes.png)
 
 ------------------------------------------------------------------------
 
 ## 1.4 Decisões de Interface (UI)
 
-### 🎨 Paleta de cores --- Identidade Sonserina
 
-  Uso            Cor               Hex
-  -------------- ----------------- -----------
-  Primária       Verde Sonserina   `#1B4332`
-  Secundária     Verde médio       `#2D6A4F`
-  Destaque/CTA   Prata claro       `#D8E2DC`
-  Alerta         Âmbar             `#E9C46A`
-  Erro           Vermelho          `#C1121F`
-  Texto          Grafite           `#1F2933`
-  Fundo          Branco            `#FFFFFF`
-
-**Justificativa:** a combinação de verde e prata reforça a identidade
-visual da Escola Sonserina, transmitindo tradição e organização. As
-cores também devem ser aplicadas considerando contraste e legibilidade.
 
 ### 🔤 Tipografia
 
@@ -296,15 +273,7 @@ cores também devem ser aplicadas considerando contraste e legibilidade.
 -   **Design tokens** no Figma para padronizar cores, espaçamentos e
     tipografia.
 
-> 🖼️ **PRINT 14 --- Style Guide / Design Tokens no Figma**\
-> ![Style guide](prints/14-style-guide.png)
 
-> 🖼️ **PRINT 15 --- Biblioteca de componentes / Variantes**\
-> ![Componentes](prints/15-componentes.png)
-
-> 🖼️ **PRINT 16 --- Comparativo ANTES x DEPOIS, com destaque para o
-> login**\
-> ![Antes e depois](prints/16-antes-depois.png)
 
 ------------------------------------------------------------------------
 
@@ -339,21 +308,12 @@ cores também devem ser aplicadas considerando contraste e legibilidade.
     acadêmicas;
 -   Estados de erro, sucesso e carregamento compreensíveis.
 
-> 🖼️ **PRINT 17 --- Exemplos de acessibilidade e legibilidade**\
-> ![Acessibilidade](prints/17-acessibilidade.png)
-
-> 🖼️ **PRINT 18 --- Verificação de contraste**\
-> ![Contraste](prints/18-contraste.png)
-
-> 🖼️ **PRINT 19 --- Versão responsiva / Visualização em diferentes
-> dispositivos**\
-> ![Responsividade](prints/19-responsivo.png)
 
 ------------------------------------------------------------------------
 
 ## 1.6 Protótipo Navegável
 
-🔗 **Link do protótipo no Figma:** \[COLE AQUI O LINK DO SEU PROTÓTIPO\]
+🔗 **Link do protótipo no Figma:** \[[LINK PARA ACESSAR PROTÓTIPO](https://www.figma.com/design/3mNQlDODsqmPzpgwbFQzp7/School-Staff-Application-Ui--Community-?node-id=109-387&t=WApz6qvlJfn2mM2y-1)\]
 
 O protótipo deve demonstrar o fluxo de utilização do professor, com
 atenção especial ao acesso inicial e às principais tarefas acadêmicas:
@@ -368,8 +328,6 @@ atenção especial ao acesso inicial e às principais tarefas acadêmicas:
 > 🖼️ **PRINT 20 --- Configuração do protótipo no Figma (conexões)**\
 > ![Protótipo](prints/20-prototipo.png)
 
-> 🖼️ **PRINT 21 --- QR Code / Link do protótipo**\
-> ![QR Code](prints/21-qrcode.png)
 
 ------------------------------------------------------------------------
 
@@ -379,29 +337,7 @@ Salvar as evidências na pasta `/prints` do repositório. Os nomes abaixo
 representam a organização sugerida para os arquivos; ajuste-os caso as
 telas finais do protótipo tenham outra nomenclatura.
 
-  \#   Evidência                                Arquivo                   Status
-  ---- ---------------------------------------- ------------------------- --------
-  01   Capa / mockup principal                  `01-capa.png`             ☐
-  02   Persona / mapa de empatia do professor   `02-persona.png`          ☐
-  03   Jornada do professor                     `03-jornada.png`          ☐
-  04   User flow no Figma                       `04-user-flow.png`        ☐
-  05   Login redesenhado                        `05-login.png`            ☐
-  06   Dashboard do professor                   `06-dashboard.png`        ☐
-  07   Calendário acadêmico                     `07-calendario.png`       ☐
-  08   Seleção / visualização de turmas         `08-turmas.png`           ☐
-  09   Lista de alunos / controle de presença   `09-presencas.png`        ☐
-  10   Lançamento / consulta de notas           `10-notas.png`            ☐
-  11   Perfil / configurações                   `11-perfil.png`           ☐
-  12   Sitemap / arquitetura da informação      `12-sitemap.png`          ☐
-  13   Wireframes                               `13-wireframes.png`       ☐
-  14   Style guide / design tokens              `14-style-guide.png`      ☐
-  15   Componentes e variantes                  `15-componentes.png`      ☐
-  16   Antes x Depois, especialmente login      `16-antes-depois.png`     ☐
-  17   Acessibilidade                           `17-acessibilidade.png`   ☐
-  18   Teste de contraste                       `18-contraste.png`        ☐
-  19   Versão responsiva                        `19-responsivo.png`       ☐
-  20   Configuração do protótipo                `20-prototipo.png`        ☐
-  21   QR Code / link do protótipo              `21-qrcode.png`           ☐
+
 
 ------------------------------------------------------------------------
 
