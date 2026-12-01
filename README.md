@@ -26,18 +26,18 @@
 
 ## 1. Visão Geral do Projeto
 
-O **Portal do Aluno da Escola Sonserina de Magia** é um produto digital
-(web/app) que centraliza a vida acadêmica do aluno: matrícula, grade de
+O **Portal do Professor da Escola Sonserina de Magia** é um produto digital
+(web/app) que centraliza a vida acadêmica do Professor: Aulas, grade de
 disciplinas, notas, biblioteca arcana, calendário de provas e
-comunicação com professores.
+comunicação com Alunos.
 
 O projeto foi contratado porque o sistema anterior apresentava:
 
--   ❌ Baixa adesão dos alunos;
+-   ❌ Baixa adesão dos Professores;
 -   ❌ Abandono nas primeiras interações;
 -   ❌ Dificuldade de uso, com navegação confusa e visual datado.
 
-**Missão:** redesenhar a experiência (UX) e a interface (UI) do portal,
+**Missão:** redesenhar a experiência (UX) e a interface (UI) da area de login,
 tornando-o **claro, funcional, intuitivo e acessível**.
 
 > 🖼️ **PRINT 01 --- Capa do projeto / Mockup principal**\
@@ -50,7 +50,7 @@ tornando-o **claro, funcional, intuitivo e acessível**.
 ### 🔎 Qual problema o produto resolve?
 
 O portal resolve o **acesso fragmentado à informação acadêmica**. Antes,
-o aluno precisava consultar e-mails, murais físicos e sistemas distintos
+o Professor precisava consultar e-mails, murais físicos e sistemas distintos
 para visualizar notas, horários e materiais. O novo produto **unifica
 tudo em uma única experiência**, reduzindo o esforço cognitivo e o
 abandono nas primeiras interações.
@@ -60,11 +60,11 @@ abandono nas primeiras interações.
   -----------------------------------------------------------------------
   Persona                 Perfil                  Contexto de uso
   ----------------------- ----------------------- -----------------------
-  **Aluno iniciante       Primeiro contato com a  Mobile, com apoio de
-  (11--14 anos)**         escola, pouca autonomia responsável
+  **Professor novato       Primeiro contato com a  Mobile, com apoio de
+  (30--64 anos)**         escola, pouca autonomia responsável
                           digital                 
 
-  **Aluno veterano        Usa o portal para a     Mobile e desktop
+  **Professor veterano    Usa o portal para a     Mobile e desktop
   (15--18 anos)**         rotina acadêmica        
 
   **Professor/Mestre**    Publica notas,          Desktop
@@ -77,9 +77,6 @@ abandono nas primeiras interações.
 -   Acessa o portal pelo celular entre as aulas;
 -   Quer consultar **notas e prazos** rapidamente, sem cliques
     desnecessários.
-
-> 🖼️ **PRINT 02 --- Persona / Mapa de empatia**\
-> ![Persona Aline](prints/02-persona.png)
 
 ### 😖 Dores e necessidades
 
@@ -145,10 +142,10 @@ Onboarding → Login → Dashboard → **Notas** → Detalhe da disciplina →
                                 preferências   fonte e idioma     
   ------------------------------------------------------------------------------
 
-> 🖼️ **PRINT 03 --- Mapa da jornada / User Flow no Figma**\
-> ![Jornada do usuário](prints/03-jornada.png)
+> 🖼️ **PRINT 03 --- Mapa da jornada**\
+> ![Jornada do usuário](prints/01-capa.png)
 
-> 🖼️ **PRINT 04 --- Fluxo principal navegável (Figma, modo protótipo)**\
+> 🖼️ **PRINT 04 --- Fluxo principal navegável**\
 > ![User flow Figma](prints/04-user-flow.png)
 
 ### 📸 Prints da nova aplicação (por etapa do fluxo)
@@ -167,13 +164,6 @@ Onboarding → Login → Dashboard → **Notas** → Detalhe da disciplina →
 
 > 🖼️ **PRINT 09 --- Calendário / Prazos**\
 > ![Calendário](prints/09-calendario.png)
-
-> 🖼️ **PRINT 10 --- Biblioteca Arcana**\
-> ![Biblioteca](prints/10-biblioteca.png)
-
-> 🖼️ **PRINT 11 --- Perfil e Configurações de acessibilidade**\
-> ![Perfil](prints/11-perfil.png)
-
 ------------------------------------------------------------------------
 
 ## 1.3 Estrutura da Solução (UX)
@@ -219,72 +209,9 @@ Detalhes e Configurações.
   Consistência de componentes         Reduz aprendizado e erro
   -----------------------------------------------------------------------
 
-> 🖼️ **PRINT 12 --- Arquitetura da informação / Sitemap**\
-> ![Sitemap](prints/12-sitemap.png)
-
-> 🖼️ **PRINT 13 --- Wireframes (baixa fidelidade)**\
-> ![Wireframes](prints/13-wireframes.png)
 
 ------------------------------------------------------------------------
 
-## 1.4 Decisões de Interface (UI)
-
-### 🎨 Paleta de cores (identidade Sonserina)
-
-  Uso            Cor               Hex
-  -------------- ----------------- -----------
-  Primária       Verde Sonserina   `#1B4332`
-  Secundária     Verde médio       `#2D6A4F`
-  Destaque/CTA   Prata claro       `#D8E2DC`
-  Alerta         Âmbar             `#E9C46A`
-  Erro           Vermelho          `#C1121F`
-  Texto          Grafite           `#1F2933`
-  Fundo          Branco            `#FFFFFF`
-
-**Justificativa:** verde e prata remetem à identidade da Sonserina
-(ambição e tradição), mantendo **contraste AA** entre texto e fundo para
-favorecer a legibilidade.
-
-### 🔤 Tipografia
-
--   **Títulos:** *Cinzel* (serifada, remete à tradição mágica), com uso
-    moderado;
--   **Corpo/UI:** *Inter* (sans-serif, com alta legibilidade em telas);
--   **Escala:** 12 / 14 / 16 / 20 / 24 / 32 px;
--   **Tamanho mínimo do corpo:** **16px**.
-
-### 🧩 Componentes
-
--   Botões primário, secundário e terciário com estados (hover, focus e
-    disabled);
--   Cards de disciplina com barra de progresso;
--   Tabs, modais, toasts e inputs com rótulo flutuante;
--   **Design tokens** no Figma (cores, espaçamento e tipografia) para
-    garantir consistência.
-
-> 🖼️ **PRINT 14 --- Style Guide / Design Tokens no Figma**\
-> ![Style guide](prints/14-style-guide.png)
-
-> 🖼️ **PRINT 15 --- Biblioteca de componentes / Variantes**\
-> ![Componentes](prints/15-componentes.png)
-
-> 🖼️ **PRINT 16 --- Comparativo ANTES x DEPOIS da interface**\
-> ![Antes e depois](prints/16-antes-depois.png)
-
-------------------------------------------------------------------------
-
-## 1.5 Acessibilidade e Inclusão
-
-### ♿ Acessibilidade
-
--   **Contraste** de acordo com WCAG 2.1 nível AA (verificado no plugin
-    Stark/Contrast);
--   **Navegação por teclado** e foco visível em todos os elementos
-    interativos;
--   **Textos alternativos** em ícones e imagens;
--   **Tamanho mínimo de toque:** 44 × 44px;
--   **Modo alto contraste** e **ajuste de fonte** nas configurações do
-    perfil.
 
 ### 👁️ Clareza visual
 
@@ -293,71 +220,24 @@ favorecer a legibilidade.
     críticas);
 -   Mensagens de erro objetivas e com sugestão de correção.
 
-### 🌍 Diversidade de usuários
 
--   Linguagem **simples e acolhedora**, sem jargões;
--   **Modo escuro** para diferentes contextos de uso;
--   Suporte a **leitor de tela** (ordem de leitura correta no Figma);
--   Design **responsivo** (mobile-first → desktop).
-
-> 🖼️ **PRINT 17 --- Configurações de acessibilidade (alto contraste,
-> fonte)**\
-> ![Acessibilidade](prints/17-acessibilidade.png)
-
-> 🖼️ **PRINT 18 --- Teste de contraste (plugin Stark/Contrast)**\
-> ![Contraste](prints/18-contraste.png)
-
-> 🖼️ **PRINT 19 --- Versão responsiva desktop**\
-> ![Desktop](prints/19-desktop.png)
 
 ------------------------------------------------------------------------
 
 ## 1.6 Protótipo Navegável
 
-🔗 **Link do protótipo no Figma:** \[COLE AQUI O LINK DO SEU PROTÓTIPO\]
+🔗 **Link do protótipo no Figma:** \[[acessar prototipo ](https://www.figma.com/proto/3mNQlDODsqmPzpgwbFQzp7/School-Staff-Application-Ui-Community?node-id=0-1&p=f&t=WApz6qvlJfn2mM2y-0&scaling=scale-down&content-scaling=fixed&starting-point-node-id=3%3A4&show-proto-sidebar=1)\]
 
-> 🖼️ **PRINT 20 --- Configuração do protótipo no Figma (conexões)**\
-> ![Protótipo](prints/20-prototipo.png)
 
-> 🖼️ **PRINT 21 --- QR Code / Link do protótipo**\
-> ![QR Code](prints/21-qrcode.png)
 
 ------------------------------------------------------------------------
 
-## 📁 Evidências e Prints
-
-Todos os prints devem ser salvos na pasta `/prints` do repositório, com
-os nomes indicados abaixo (`01-capa.png` a `21-qrcode.png`).
-
-  \#   Evidência                   Arquivo                   Status
-  ---- --------------------------- ------------------------- --------
-  01   Capa / mockup principal     `01-capa.png`             ☐
-  02   Persona / mapa de empatia   `02-persona.png`          ☐
-  03   Jornada do usuário          `03-jornada.png`          ☐
-  04   User flow no Figma          `04-user-flow.png`        ☐
-  05   Onboarding                  `05-onboarding.png`       ☐
-  06   Login                       `06-login.png`            ☐
-  07   Dashboard                   `07-dashboard.png`        ☐
-  08   Notas + detalhe             `08-notas.png`            ☐
-  09   Calendário                  `09-calendario.png`       ☐
-  10   Biblioteca                  `10-biblioteca.png`       ☐
-  11   Perfil / acessibilidade     `11-perfil.png`           ☐
-  12   Sitemap                     `12-sitemap.png`          ☐
-  13   Wireframes                  `13-wireframes.png`       ☐
-  14   Style guide                 `14-style-guide.png`      ☐
-  15   Componentes                 `15-componentes.png`      ☐
-  16   Antes x Depois              `16-antes-depois.png`     ☐
-  17   Config. acessibilidade      `17-acessibilidade.png`   ☐
-  18   Teste de contraste          `18-contraste.png`        ☐
-  19   Versão desktop              `19-desktop.png`          ☐
-  20   Config. do protótipo        `20-prototipo.png`        ☐
-  21   QR Code / link              `21-qrcode.png`           ☐
 
 ------------------------------------------------------------------------
 
 ## ✅ Conclusão
 
-O projeto do **Portal do Aluno da Escola Sonserina de Magia** demonstra
+O projeto do **Portal  da Escola Sonserina de Magia** demonstra
 a aplicação prática de fundamentos de **UX** (pesquisa, jornada e
 arquitetura da informação) e **UI** (sistema visual, componentes e
 design tokens), resultando em uma interface **clara, funcional,
